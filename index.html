@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doggy World 🐶</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">🐶 Doggy World</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#breeds">Dog Breeds</a>
+        <a href="#care">Pet Care</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Welcome to <span>Doggy World!</span></h1>
+        <h2>Where Every Dog Is Special 🐾</h2>
+        <p>Discover the happiness, love and joy that dogs bring into our lives.</p>
+        <a href="#breeds" class="btn">Explore Dogs</a>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Doggy World ❤️</h2>
+    <p>
+        Doggy World is a happy place for dog lovers!
+        Learn about different dog breeds, discover pet care tips
+        and explore the wonderful world of our furry friends.
+    </p>
+</section>
+
+<section id="breeds" class="breeds">
+    <h2>Popular Dog Breeds 🐕</h2>
+
+    <div class="dog-container">
+        <div class="dog-card">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=500" alt="Golden Retriever">
+            <h3>Golden Retriever</h3>
+            <p>Friendly, intelligent and loving.</p>
+        </div>
+
+        <div class="dog-card">
+            <img src="https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?w=500" alt="German Shepherd">
+            <h3>German Shepherd</h3>
+            <p>Brave, loyal and protective.</p>
+        </div>
+
+        <div class="dog-card">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500" alt="Cute Dog">
+            <h3>Labrador</h3>
+            <p>Playful, gentle and energetic.</p>
+        </div>
+    </div>
+</section>
+
+<section id="care" class="care">
+    <h2>Dog Care Tips 🦴</h2>
+    <div class="tips">
+        <div>🥩 Feed your dog healthy food.</div>
+        <div>💧 Always provide fresh water.</div>
+        <div>🏃 Give your dog daily exercise.</div>
+        <div>🩺 Visit the veterinarian regularly.</div>
+        <div>❤️ Give your dog love and attention.</div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us 📩</h2>
+    <p>Have questions? Send us a message!</p>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message 🐾</button>
+    </form>
+    <p id="response"></p>
+</section>
+
+<footer>
+    <h3>🐶 Doggy World</h3>
+    <p>Made with ❤️ for dog lovers everywhere.</p>
+    <p>© 2026 Doggy World. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
